@@ -1,0 +1,24 @@
+slug: ente-photos
+enabled: true
+
+app:
+  id: io.ente.photos.independent
+  name: Ente Photos
+  author: Ente
+  description: End-to-end encrypted photo storage and backup (independent Android build)
+  categories:
+    - Photos
+    - Self-Hosted
+
+source:
+  type: github-releases
+  repo: ente/ente
+  tagRegex: "^photos-v(\\d+\\.\\d+\\.\\d+)$"
+  versionGroup: 1
+  assetRegex: "\\.apk$"
+  includePrerelease: false
+  sortBy: publishedAt
+  maxPages: 5
+
+obtainium:
+  autoApkFilterByArch: true

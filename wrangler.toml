@@ -1,0 +1,11 @@
+name = "obtainium-relay"
+compatibility_date = "2026-12-01"
+# account_id = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+
+# Keep top-level routes ABOVE [assets] when enabling a custom domain:
+# routes = [
+#   { pattern = "obtainium-relay.example.com", custom_domain = true }
+# ]
+
+[assets]
+directory = "./dist"

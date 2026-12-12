@@ -1,0 +1,28 @@
+site:
+  title: Obtainium Relay
+  description: Accelerated Android app updates and Obtainium feed catalog
+  baseUrl: ${SITE_BASE_URL:-https://example.com}
+
+delivery:
+  # "proxy" rewrites GitHub download URLs via a proxy template;
+  # "mirror" uploads APKs to S3-compatible object storage with automatic retention cleanup.
+  defaultMode: proxy
+
+  proxy:
+    # Supported placeholders: {url}, {encodedUrl}, {host}, {path}
+    template: https://gh-proxy.com/{url}
+
+  mirror:
+    bucket: ${S3_BUCKET:-}
+    endpoint: ${S3_ENDPOINT:-}
+    region: ${S3_REGION:-auto}
+    publicBaseUrl: ${S3_PUBLIC_BASE_URL:-}
+    keyPrefix: apps
+    forcePathStyle: false
+    retention:
+      # Automatically delete oldest files when stored file count for an app reaches/exceeds maxFiles.
+      maxFiles: 5
+
+github:
+  apiBaseUrl: https://api.github.com
+  maxPages: 5

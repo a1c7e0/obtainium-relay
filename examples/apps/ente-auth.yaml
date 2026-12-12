@@ -1,0 +1,24 @@
+slug: ente-auth
+enabled: true
+
+app:
+  id: io.ente.auth
+  name: Ente Auth
+  author: Ente
+  description: Open-source 2FA authenticator with end-to-end encrypted cloud sync
+  categories:
+    - Security
+    - Self-Hosted
+
+source:
+  type: github-releases
+  repo: ente/ente
+  tagRegex: "^auth-v(\\d+\\.\\d+\\.\\d+)$"
+  versionGroup: 1
+  assetRegex: "\\.apk$"
+  includePrerelease: false
+  sortBy: publishedAt
+  maxPages: 5
+
+obtainium:
+  autoApkFilterByArch: true

@@ -1,0 +1,24 @@
+slug: obtainium
+enabled: true
+
+app:
+  id: dev.imranr.obtainium
+  name: Obtainium
+  author: ImranR98
+  description: Get Android app updates straight from the source
+  categories:
+    - System
+
+source:
+  type: github-releases
+  repo: ImranR98/Obtainium
+  tagRegex: "^v?(\\d+\\.\\d+\\.\\d+.*)$"
+  versionGroup: 1
+  assetRegex: "\\.apk$"
+  excludeAssetRegex: "fdroid"
+  includePrerelease: false
+  sortBy: publishedAt
+  maxPages: 2
+
+obtainium:
+  autoApkFilterByArch: true
